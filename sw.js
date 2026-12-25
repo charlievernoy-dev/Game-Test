@@ -16,6 +16,8 @@ self.addEventListener('activate', e => {
 self.addEventListener('fetch', e => {
   const url = new URL(e.request.url);
   if (e.request.method !== 'GET' || url.origin !== location.origin) return;
+  // Graveyard Shift lives in a folder inside this one and has its own saved copy. Leave it alone.
+  if (url.pathname.startsWith(new URL('graveyard-shift', registration.scope).pathname)) return;
   const key = e.request.mode === 'navigate' ? './' : e.request;
   const fresh = fetch(url.href, { cache: 'no-cache' }).then(async r => {
     if (r.ok) await (await caches.open(CACHE)).put(key, r.clone());

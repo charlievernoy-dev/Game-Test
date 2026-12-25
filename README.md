@@ -17,3 +17,7 @@ On a keyboard: Space, Shift and P (pause).
 The fonts inside `index.html` are Dela Gothic One and Outfit, both under the SIL Open Font License 1.1 (`FONTS-LICENSE.txt`).
 
 GitHub Pages serves the `main` branch from the root folder.
+
+## Also here
+
+`graveyard-shift/` is a separate game, a modern-day action RPG, with its own saves and offline copy.

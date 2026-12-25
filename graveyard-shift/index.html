@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Graveyard Shift</title>
+<meta name="claude:search" content="Graveyard Shift is a 3D top-down action RPG for the phone, set in a modern city at night. Pick a Bouncer, Courier or Electrician, fight down through a haunted subway, a dead mall and a cursed office tower, and collect random loot, skills and upgrades. A hack and slash dungeon crawler, or looter, with bosses.">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#0b0d10">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Graveyard Shift">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game">
+  <canvas id="view"></canvas>
+  <canvas id="over"></canvas>
+  <div id="shade"></div><div id="hurt"></div>
+  <div id="pad"><i></i></div>
+
+  <div id="hud" hidden>
+    <div id="vitals">
+      <button id="badge" aria-label="Skills"><b id="lv">1</b><em id="pts" hidden></em></button>
+      <div id="bars"><div id="hp"><i></i><span></span></div><div id="xp"><i></i></div><div id="cash"></div></div>
+    </div>
+    <div id="corner"><canvas id="map" width="200" height="200"></canvas><button id="menu"><svg viewBox="0 0 24 24"><path d="M7 2h10a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Zm0 3v12h10V5H7Zm3.500 14v1h3v-1h-3Z"/></svg>Bag<em id="new" hidden></em></button></div>
+    <div id="quest"></div>
+    <div id="bossbar" hidden><b></b><div><i></i></div></div>
+    <div id="toasts" role="status"></div>
+    <button id="act" hidden></button>
+    <div id="keys">
+      <button id="k0" class="sk"></button><button id="k1" class="sk"></button><button id="k2" class="sk"></button>
+      <button id="kd" class="sk" aria-label="Dodge"></button><button id="kh" class="sk" aria-label="Drink"></button>
+    </div>
+  </div>
+  <div id="banner"><b></b><span></span></div>
+
+  <div id="title" hidden>
+    <header><h1>Graveyard<br>Shift</h1><p>The 13 Line hit something below the city. It is 3:13 AM, and you are the only one still on the clock.</p></header>
+    <footer>
+      <div id="picks"></div>
+      <p id="blurb"></p>
+      <button id="start" class="big"></button>
+      <button id="code" class="link">Move a saved game</button>
+    </footer>
+  </div>
+  <div id="sheet" hidden></div>
+  <div id="load">Loading</div>
+</div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
